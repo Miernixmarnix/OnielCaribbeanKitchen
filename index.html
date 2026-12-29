@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="O'Niel Caribbean Kitchen in San Nicolas, Aruba. Jamaican and local Aruban dishes, live music nights and the murals of the Art Walk. Closed on Mondays.">
 <meta name="theme-color" content="#FBF7EC">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23171412'/%3E%3Crect x='8' y='10' width='16' height='12' rx='2' fill='%23F1EBC4'/%3E%3Cpath d='M13 3h6v9l-3-2-3 2z' fill='%23C8302A'/%3E%3C/svg%3E">
+<link rel="icon" href="assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
@@ -78,12 +78,9 @@ img,video,svg,iframe{display:block}
 .media.is-missing>img,.media.is-missing>video{display:none}
 .ph{display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center;color:var(--ink);font-size:14px;font-weight:600;
   background:repeating-linear-gradient(0deg,rgba(110,80,40,.10) 0 2px,transparent 2px 22px),var(--tint)}
-.ph svg{width:42px;height:42px}
 .media.is-missing .ph{display:flex}
 .ph code{font:500 12px ui-monospace,Consolas,monospace;color:var(--ink);opacity:.7;overflow-wrap:anywhere}
-.tag{position:absolute;left:10px;top:10px;z-index:2;padding:4px 9px;border-radius:6px;background:rgba(20,32,42,.72);color:#fff;font-size:12px;font-weight:600}
-.media.is-missing .tag{display:none}
-.cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:32px 12px 10px;background:linear-gradient(to top,rgba(20,32,42,.7),transparent);color:#fff;font-size:14px;font-weight:600;text-align:left}
+.cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:32px 12px 10px;background:linear-gradient(to top,rgba(23,20,18,.7),transparent);color:#fff;font-size:14px;font-weight:600;text-align:left}
 .media.is-missing .cap{display:none}
 </style>
 </head>
@@ -95,15 +92,13 @@ img,video,svg,iframe{display:block}
   - ALL content you'll want to change lives at the top of the <script> at the bottom:
       CONFIG   ← phone, address, hours, links, ratings, languages
       HERO     ← hero photo / video
-      PHOTOS   ← photo slots (assets/photos/name-sm.jpg 800px + name.jpg 1920px)
-      MENU     ← sample menu (placeholders until confirmed)
+      PHOTOS   ← gallery (assets/photos/name-sm.jpg 800px wide + name.jpg 1920px)
+      MENU     ← menu (see the note above it for where it comes from)
       T        ← all page text, one block per language
   - Any text marked [price] or "to be confirmed" is a placeholder. Never fill it in without the owner's OK.
   ============================================================
 -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <!-- Simple mark based on their logo (black circle, cream label, red ribbon). Their real logo goes in assets/logo.jpg -->
-  <symbol id="i-logo" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#171412"/><rect x="11" y="15" width="26" height="18" rx="3" fill="#F1EBC4"/><path d="M19 4h10v14l-5-3-5 3z" fill="#C8302A"/><path d="M15 25h18M17 29h14" stroke="#171412" stroke-width="1.8"/></symbol>
 
   <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 10h19M6 15h4"/></g></symbol>
   <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></g></symbol>
@@ -137,9 +132,7 @@ img,video,svg,iframe{display:block}
 .bar{position:sticky;top:0;z-index:30;background:rgba(246,241,231,.97);border-bottom:1px solid var(--line)}
 .bar .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"logo lang" "tabs tabs";align-items:center;column-gap:12px}
 .logo{grid-area:logo;display:flex;align-items:center;gap:8px;height:58px;font:700 22px/1 var(--font-head);white-space:nowrap}
-.logo svg{width:32px;height:32px}
-.logo-img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none}
-.has-logo .logo svg,.has-logo .foot .name svg{display:none}
+.logo img{width:42px;height:42px;border-radius:50%;flex:none}
 .h1,.h2{letter-spacing:-.01em}
 .lang{grid-area:lang;display:flex;padding:3px;border:1px solid var(--line);border-radius:50px;background:var(--card)}
 .lang button{min-width:42px;min-height:36px;padding:0 9px;border-radius:50px;font-size:13px;font-weight:700;letter-spacing:.03em;color:var(--soft)}
@@ -157,7 +150,7 @@ img,video,svg,iframe{display:block}
 </style>
 <header class="bar">
   <div class="wrap">
-    <a href="#home" class="logo" aria-label="O'Niel Caribbean Kitchen, home"><img class="logo-img" data-logo alt="" hidden><svg aria-hidden="true"><use href="#i-logo"/></svg><span>O'Niel</span></a>
+    <a href="#home" class="logo" aria-label="O'Niel Caribbean Kitchen, home"><img src="assets/logo.jpg" alt="" width="192" height="192"><span>O'Niel</span></a>
     <div class="lang" id="lang" role="group" aria-label="Language"></div>
     <nav class="tabs" aria-label="Pages">
       <a href="#home" data-page="home" data-t="nav_home">Home</a>
@@ -325,13 +318,10 @@ img,video,svg,iframe{display:block}
 .menu li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-top:1px solid var(--line)}
 .menu li .nm{font-weight:600}
 .menu li .nm small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
-.menu li .fill{flex:1;border-bottom:1.5px dotted rgba(20,32,42,.25);transform:translateY(-4px)}
+.menu li .fill{flex:1;border-bottom:1.5px dotted rgba(23,20,18,.25);transform:translateY(-4px)}
 .menu li .pr{font-weight:600;white-space:nowrap}
 .menu li .pr.ph-txt{font:500 14px ui-monospace,Consolas,monospace;color:var(--accent)}
-@media(min-width:820px){.intro{padding:64px 0 8px}.feat{display:flex;gap:16px;align-items:flex-start;margin-top:24px;padding:20px;border-left:5px solid var(--primary)}
-.feat .dot{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:50%;background:var(--tint);color:var(--primary)}
-.feat p{margin-top:4px;color:var(--soft)}
-.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.steps li{flex-direction:column}.menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}}
+@media(min-width:820px){.intro{padding:64px 0 8px}.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.steps li{flex-direction:column}.menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}}
 </style>
 <main id="page-menu" data-view="menu" hidden>
   <section class="intro">
@@ -444,12 +434,10 @@ img,video,svg,iframe{display:block}
 .foot{background:var(--alt);border-top:1px solid var(--line);font-size:15px}
 .foot .top{display:grid;gap:20px;padding-top:40px;padding-bottom:28px}
 .foot .name{display:flex;align-items:center;gap:8px;font:700 22px/1 var(--font-head)}
-.foot .name svg{width:30px;height:30px}
+.foot .name img{width:40px;height:40px;border-radius:50%;flex:none}
 .foot address{margin-top:10px;font-style:normal;color:var(--soft)}
 .foot .fb{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:50px;background:var(--card);font-weight:600;width:fit-content}
 .foot .fb:hover{border-color:var(--primary)}
-.foot .credit a{text-decoration:underline;text-underline-offset:2px}
-.foot .credit #photoCredits{display:block;margin-bottom:6px}
 .foot .credit{padding-top:16px;padding-bottom:20px;border-top:1px solid var(--line);font-size:12px;color:var(--soft);opacity:.85}
 @media(min-width:820px){.foot .top{grid-template-columns:1fr auto;align-items:center}}
 /* Sticky Call / Directions bar on phones */
@@ -462,13 +450,13 @@ html.lock .quick{display:none}
 <footer class="foot">
   <div class="wrap top">
     <div>
-      <p class="name"><img class="logo-img" data-logo alt="" hidden><svg aria-hidden="true"><use href="#i-logo"/></svg>O'Niel Caribbean Kitchen</p>
+      <p class="name"><img src="assets/logo.jpg" alt="" width="192" height="192"><span>O'Niel Caribbean Kitchen</span></p>
       <address><span data-address></span><br><a data-link="tel" data-phone></a></address>
     </div>
     <span class="ctas"><a data-link="facebook" class="fb"><svg class="ic"><use href="#i-fb"/></svg>Facebook</a><a data-link="instagram" class="fb"><svg class="ic"><use href="#i-ig"/></svg>Instagram</a></span>
   </div>
   <!-- DEMO credit: keep it small -->
-  <p class="wrap credit"><span id="photoCredits"></span>Concept demo by HIXZ Media</p>
+  <p class="wrap credit">Concept demo by HIXZ Media</p>
 </footer>
 <nav class="quick" aria-label="Quick actions">
   <a data-link="tel" class="btn btn-o"><svg class="ic"><use href="#i-phone"/></svg><span data-t="btn_call">Call</span></a>
@@ -507,7 +495,6 @@ html.lock .quick{display:none}
     address:   'Bernard van de Veen Zeppenfeldstraat 15, San Nicolas, Aruba',
     phone:     '+297 584 8700',
     tel:       '+2975848700',
-    logo:      'assets/logo.jpg',                    // save their Facebook profile picture here (it shows up by itself)
     facebook:  'https://www.facebook.com/OnielCaribbeanKitchen297/',
     instagram: 'https://www.instagram.com/oneilcaribbeankitchen/',
     reserve:   'https://menuaruba.com/reservations-oniel',   // their reservation page (linked from Google Maps)
@@ -534,29 +521,30 @@ html.lock .quick{display:none}
     ],
 
     languages: ['en', 'pap', 'nl'],
-    showFilePaths: true          // set to false before the pitch
+    showFilePaths: false   // true = empty photo slots show which file to add (handy while building)
   };
 
   // ===================== SWAP: hero =====================
-  // Save their Facebook cover photo as assets/photos/cover.jpg (one file is enough: `url` skips the -sm version)
+  // photo: name of a photo in assets/photos/ (name-sm.jpg on phones, name.jpg on big screens)
+  // video: optional silent loop, e.g. 'assets/videos/hero-loop.mp4' (H.264, faststart, ~1–1.5 MB). Leave '' for photo only.
   const HERO = {
-    photo: 'cover',
-    url: 'assets/photos/cover.jpg',
+    photo: 'curry-lobster',
     video: '',
-    sample: false,
-    position: '50% 45%',
-    alt: "A plate of surf and turf at O'Niel Caribbean Kitchen"
+    position: '50% 55%',
+    alt: 'Lobster in a yellow sauce with rice and peas and fried plantain'
   };
 
   // ===================== SWAP: photos =====================
-  // Save photos from their Facebook into assets/photos/ with these names (name.jpg + name-sm.jpg, or set `url`).
+  // From O'Niel's Facebook page and Google Maps listing. Swap in the owner's own photos before the site goes live.
+  // Each needs assets/photos/name-sm.jpg (800px wide) and assets/photos/name.jpg (1920px). Lowercase, hyphens.
+  // 6 photos fill the grid neatly (one big + five small).
   const PHOTOS = [
-    { name: 'oxtail',         caption: { en: 'Oxtail',                 pap: 'Rabo di baca',        nl: 'Ossenstaart' },          alt: 'A plate of oxtail' },
-    { name: 'coconut-shrimp', caption: { en: 'Coconut shrimp',         pap: 'Camaron di coco',     nl: 'Kokosgarnalen' },        alt: 'Coconut shrimp' },
-    { name: 'jerk-chicken',   caption: { en: 'Jerk chicken',           pap: 'Galiña jerk',         nl: 'Jerk chicken' },         alt: 'Jerk chicken' },
-    { name: 'murals',         caption: { en: 'The murals outside',     pap: 'E muralnan pafo',     nl: 'De muurschilderingen' }, alt: 'Street art murals in San Nicolas' },
-    { name: 'live-music',     caption: { en: 'Live music nights',      pap: 'Anochi di musica',    nl: 'Livemuziekavonden' },    alt: 'A band playing at the restaurant' },
-    { name: 'dining-room',    caption: { en: 'Inside the restaurant',  pap: 'Paden di restaurant', nl: 'Binnen in het restaurant' }, alt: 'The dining room' }
+    { name: 'fish-rice-peas', caption: { en: 'Grilled fish with rice and peas', pap: 'Pisca na grill cu arroz cu bonchi', nl: 'Gegrilde vis met rice and peas' }, alt: 'A whole grilled fish with rice and peas, fried plantain and salad' },
+    { name: 'lobster-plate',  caption: { en: 'Surf and turf', pap: 'Surf and turf', nl: 'Surf and turf' }, alt: 'Lobster tail and steak with mashed potato, plantain and vegetables' },
+    { name: 'jerk-plate',     caption: { en: 'Chicken with rice and peas', pap: 'Galiña cu arroz cu bonchi', nl: 'Kip met rice and peas' }, alt: 'Glazed chicken with rice and peas, salad and a pink drink' },
+    { name: 'plate-3',        caption: { en: 'Big plates, Caribbean style', pap: 'Plato grandi, estilo Caribense', nl: 'Grote borden, Caribische stijl' }, alt: 'A plate with rice and peas, a stew, potato salad and fried plantain' },
+    { name: 'storefront',     caption: { en: 'Look for the sign in San Nicolas', pap: 'Buska e bord na San Nicolas', nl: 'Zoek het bord in San Nicolas' }, alt: "The street outside O'Niel Caribbean Kitchen with its sign" },
+    { name: 'bar',            caption: { en: 'Drinks at the bar', pap: 'Bebida na bar', nl: 'Drankjes aan de bar' }, alt: 'The bar with shelves of bottles and Christmas decorations' }
   ];
 
   // ===================== SWAP: menu =====================
@@ -626,7 +614,7 @@ html.lock .quick{display:none}
       visit_h: 'Find us in San Nicolas', visit_lead: "In the heart of old downtown San Nicolas, on the Art Walk. There's street parking and a public lot nearby.",
       landmark: 'On the San Nicolas Art Walk',
       l_addr: 'Address', l_hours: 'Hours', l_pay: 'Payment', l_phone: 'Phone', tbc: 'Hours to be confirmed',
-      ph: 'Photo coming soon', sample: 'Sample photo', photo_by: 'Photo:', credits: ''
+      ph: 'Photo coming soon'
     },
     pap: {
       nav_home: 'Inicio', nav_menu: 'Menu', nav_reviews: 'Reseña', nav_visit: 'Bishita',
@@ -661,7 +649,7 @@ html.lock .quick{display:none}
       visit_h: 'Haña nos na San Nicolas', visit_lead: 'Den curason di centro bieuw di San Nicolas, riba e Art Walk. Tin parkeo na caya y un parkeo publico cerca.',
       landmark: 'Riba e Art Walk di San Nicolas',
       l_addr: 'Adres', l_hours: 'Horario', l_pay: 'Pago', l_phone: 'Telefon', tbc: 'Horario pa confirma',
-      ph: 'Potret ta bin pronto', sample: 'Potret di ehempel', photo_by: 'Potret:', credits: ''
+      ph: 'Potret ta bin pronto'
     },
     nl: {
       nav_home: 'Home', nav_menu: 'Menu', nav_reviews: 'Reviews', nav_visit: 'Bezoek',
@@ -696,9 +684,8 @@ html.lock .quick{display:none}
       visit_h: 'Je vindt ons in San Nicolas', visit_lead: 'In het hart van het oude centrum van San Nicolas, aan de Art Walk. Parkeren kan op straat en op een openbaar terrein vlakbij.',
       landmark: 'Aan de Art Walk van San Nicolas',
       l_addr: 'Adres', l_hours: 'Openingstijden', l_pay: 'Betalen', l_phone: 'Telefoon', tbc: 'Openingstijden nog te bevestigen',
-      ph: 'Foto volgt', sample: 'Voorbeeldfoto', photo_by: 'Foto:', credits: ''
-    },
-    es: {}
+      ph: 'Foto volgt'
+    }
   };
   // =====================================================================
 
@@ -711,8 +698,6 @@ html.lock .quick{display:none}
   // --- Links from CONFIG ---
   const hrefs = { directions: CONFIG.directions, google: CONFIG.google, tripadvisor: CONFIG.tripadvisor, facebook: CONFIG.facebook, instagram: CONFIG.instagram, reserve: CONFIG.reserve, tel: 'tel:' + CONFIG.tel };
   $$('[data-link]').forEach(a => { const h = hrefs[a.dataset.link]; if (!h) { a.hidden = true; return; } a.href = h; if (!h.startsWith('tel:')) { a.target = '_blank'; a.rel = 'noopener'; } });
-  // Real logo: shows assets/logo file when it exists, otherwise the simple mark stays
-  if (CONFIG.logo) { const probe = new Image(); probe.onload = () => { $$('[data-logo]').forEach(i => { i.src = CONFIG.logo; i.hidden = false; }); document.documentElement.classList.add('has-logo'); }; probe.src = CONFIG.logo; }
   $$('[data-address]').forEach(el => el.textContent = CONFIG.address);
   $$('[data-phone]').forEach(el => el.textContent = CONFIG.phone);
   $$('[data-stars]').forEach(el => {
@@ -722,12 +707,12 @@ html.lock .quick{display:none}
   });
 
   // --- Media helper: <div class="media"> with small/large image (+ optional video) and a placeholder ---
-  function fillMedia(m, { name, url, video, alt, sample, eager }) {
-    const sm = url || `assets/photos/${name}-sm.jpg`, lg = url || `assets/photos/${name}.jpg`;
+  function fillMedia(m, { name, video, alt, eager }) {
+    const sm = `assets/photos/${name}-sm.jpg`, lg = `assets/photos/${name}.jpg`;
     m.dataset.src = video || sm;
     const img = document.createElement('img');
     img.alt = alt || ''; img.decoding = 'async'; if (!eager) img.loading = 'lazy';
-    if (!url) { img.srcset = `${sm} 800w, ${lg} 1600w`; img.sizes = '(min-width: 820px) 50vw, 100vw'; }
+    img.srcset = `${sm} 800w, ${lg} 1920w`; img.sizes = eager ? '(min-width: 820px) 50vw, 100vw' : '(min-width: 820px) 34vw, 50vw';
     img.src = sm;
     m.appendChild(img);
     if (video) {
@@ -736,17 +721,16 @@ html.lock .quick{display:none}
       v.setAttribute('aria-hidden', 'true'); m.appendChild(v);
       v.addEventListener('error', () => v.remove());
     }
-    if (sample) { const tg = document.createElement('span'); tg.className = 'tag'; tg.dataset.t = 'sample'; m.appendChild(tg); }
     const ph = document.createElement('div'); ph.className = 'ph';
-    ph.innerHTML = '<svg aria-hidden="true"><use href="#i-logo"/></svg><span data-t="ph"></span>' + (CONFIG.showFilePaths ? '<code></code>' : '');
-    if (CONFIG.showFilePaths) ph.querySelector('code').textContent = url ? url : `${lg} + ${name}-sm.jpg`;
+    ph.innerHTML = '<span data-t="ph">Photo coming soon</span>' + (CONFIG.showFilePaths ? '<code></code>' : '');
+    if (CONFIG.showFilePaths) ph.querySelector('code').textContent = `${lg} + ${name}-sm.jpg`;
     m.appendChild(ph);
     img.addEventListener('error', () => m.classList.add('is-missing'));
     img.addEventListener('load', () => m.classList.remove('is-missing'));
   }
 
   // --- Hero ---
-  fillMedia($('#heroMedia'), { name: HERO.photo, url: HERO.url, video: HERO.video, alt: HERO.alt, sample: HERO.sample, eager: true });
+  fillMedia($('#heroMedia'), { name: HERO.photo, video: HERO.video, alt: HERO.alt, eager: true });
   if (HERO.position) $$('#heroMedia img, #heroMedia video').forEach(el => el.style.objectPosition = HERO.position);
 
   // --- Gallery ---
@@ -754,24 +738,10 @@ html.lock .quick{display:none}
   PHOTOS.forEach((p, i) => {
     const b = document.createElement('button'); b.type = 'button'; b.dataset.i = i;
     const m = document.createElement('div'); m.className = 'media';
-    fillMedia(m, { name: p.name, url: p.url, alt: p.alt, sample: p.sample });
+    fillMedia(m, { name: p.name, alt: p.alt });
     const cap = document.createElement('span'); cap.className = 'cap'; cap.dataset.cap = i; m.appendChild(cap);
     b.appendChild(m); gal.appendChild(b);
   });
-
-  // --- Photo credits (required by the free licenses of the placeholder photos) ---
-  function renderCredits() {
-    const box = $('#photoCredits'); box.innerHTML = '';
-    const list = [HERO, ...PHOTOS].filter(p => p.url && p.credit);
-    if (!list.length) return;
-    box.append(t('credits') + ' ');
-    list.forEach((p, i) => {
-      const a = document.createElement('a'); a.href = p.credit.link; a.target = '_blank'; a.rel = 'noopener';
-      a.textContent = `${p.credit.by} (${p.credit.license})`;
-      box.append(a); if (i < list.length - 1) box.append(', ');
-    });
-    box.append('.');
-  }
 
   // --- Menu ---
   function renderMenu() {
@@ -830,7 +800,7 @@ html.lock .quick{display:none}
     $('#revLead').hidden = noRatings; $('#revLeadNo').hidden = !noRatings;
     $$('[data-cap]').forEach(el => el.textContent = L(PHOTOS[el.dataset.cap].caption));
     $$('#lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
-    renderMenu(); renderHours(); renderCredits();
+    renderMenu(); renderHours();
   }
   function setLang(code) { lang = code; try { localStorage.setItem('on-lang', code); } catch (e) {} applyLang(); }
   applyLang();
@@ -854,9 +824,9 @@ html.lock .quick{display:none}
   function show(i) {
     const list = shown(); if (!list.length) return;
     cur = (i + list.length) % list.length; const p = PHOTOS[list[cur].dataset.i];
-    lbimg.src = p.url || `assets/photos/${p.name}.jpg`; lbimg.alt = p.alt;
+    lbimg.src = `assets/photos/${p.name}.jpg`; lbimg.alt = p.alt;
     $('#lbcount').textContent = `${cur + 1} / ${list.length}`;
-    $('#lbcap').textContent = L(p.caption) + (p.credit ? ` · ${t('photo_by')} ${p.credit.by} (${p.credit.license})` : '');
+    $('#lbcap').textContent = L(p.caption);
   }
   function close() { lb.hidden = true; document.documentElement.classList.remove('lock'); lbimg.removeAttribute('src'); if (lastFocus) lastFocus.focus(); }
   gal.addEventListener('click', e => {
